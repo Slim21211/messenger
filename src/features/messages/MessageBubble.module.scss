@@ -1,0 +1,165 @@
+.bubble {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  max-width: 70%;
+  animation: slideIn 0.2s ease-out;
+
+  &.own {
+    align-self: flex-end;
+    align-items: flex-end;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.senderName {
+  font-size: 12px;
+  color: #8c8c8c;
+  margin-bottom: 4px;
+  padding-left: 12px;
+}
+
+.content {
+  padding: 8px 12px;
+  border-radius: 12px;
+  color: white;
+  word-wrap: break-word;
+  position: relative;
+}
+
+.text {
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+.fileContainer {
+  margin-bottom: 8px;
+}
+
+.image {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;
+}
+
+.fileLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+}
+
+.fileSize {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.time {
+  font-size: 11px;
+}
+
+.edited {
+  font-size: 10px;
+  font-style: italic;
+}
+
+.checkIcon {
+  font-size: 12px;
+}
+
+.moreIcon {
+  cursor: pointer;
+  padding: 2px;
+  margin-left: 4px;
+
+  &:hover {
+    opacity: 1;
+  }
+}
+
+.editContainer {
+  width: 100%;
+}
+
+.editInput {
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  color: #000;
+
+  &:focus {
+    background: white;
+  }
+}
+
+.editActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  justify-content: flex-end;
+
+  button {
+    padding: 4px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    &:last-child {
+      background: rgba(255, 255, 255, 0.9);
+      color: #1890ff;
+
+      &:hover {
+        background: white;
+      }
+    }
+  }
+}
+
+.deletedMessage {
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #f0f0f0;
+  color: #8c8c8c;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .bubble {
+    max-width: 85%;
+  }
+}
